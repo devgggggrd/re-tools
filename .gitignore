@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.tmp_jobs/
+sample_pdfs/
+*.docx
+*.pdf
+.DS_Store
